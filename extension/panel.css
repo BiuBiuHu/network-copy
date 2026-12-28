@@ -556,3 +556,11 @@ body {
   #detailPane { width: auto; flex: 1; min-width: 0; }
   .th-type, .c-type { display: none; }
 }
+/* Session-only consent: never capture until explicitly accepted. */
+#privacyConsent { width: min(560px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; margin: auto; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg1); color: var(--txt); font-size: 13px; }
+#privacyConsent::backdrop { background: rgba(0,0,0,.66); }
+#privacyConsent h2 { font-size: 18px; margin-bottom: 12px; }
+#privacyConsent p { margin: 10px 0; }
+#privacyConsent a { color: var(--accent); }
+.privacy-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+#privacyAccept { background: var(--accent-deep); color: white; }

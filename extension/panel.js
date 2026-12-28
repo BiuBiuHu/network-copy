@@ -1155,15 +1155,31 @@ function boot() {
   const hasDevtools = typeof chrome !== 'undefined' && chrome.devtools && chrome.devtools.network;
   const wantDemo = new URLSearchParams(location.search).has('demo');
   if (hasDevtools) {
-    chrome.devtools.network.onRequestFinished.addListener((har) => addEntry(har));
-    chrome.devtools.network.onNavigated.addListener(() => {
-      if (!state.preserveLog) {
-        state.entries = [];
-        state.selectedId = null;
-        renderDetail();
-        markDirty();
-      }
-    });
+    // Explicit opt-in before registering any network listeners. A new panel
+    // session starts without consent; pause/clear remain available afterwards.
+    const consent = $('privacyConsent');
+    const record = $('recordBtn');
+    const normalRecordClick = record.onclick;
+    state.recording = false;
+    record.classList.remove('recording');
+    record.title = '开始录制网络请求';
+    record.onclick = () => consent.showModal();
+    $('privacyLater').onclick = () => consent.close();
+    $('privacyAccept').onclick = () => {
+      chrome.devtools.network.onRequestFinished.addListener((har) => addEntry(har));
+      chrome.devtools.network.onNavigated.addListener(() => {
+        if (!state.preserveLog) {
+          state.entries = [];
+          state.selectedId = null;
+          renderDetail();
+          markDirty();
+        }
+      });
+      record.onclick = normalRecordClick;
+      normalRecordClick();
+      consent.close();
+    };
+    consent.showModal();
   } else if (wantDemo) {
     state.demo = true;
     $('demoBadge').hidden = false;

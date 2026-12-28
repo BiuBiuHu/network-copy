@@ -64,6 +64,16 @@
     <span id="statRight" class="dim"></span>
   </div>
 </div>
+<dialog id="privacyConsent" aria-labelledby="privacyTitle">
+  <h2 id="privacyTitle">开始录制网络请求？</h2>
+  <p>Network Copy 仅用于调试当前 DevTools 检查的网页。录制会在本地内存中处理请求 URL、请求头、响应头、Cookie、请求体、响应体及耗时；这些内容可能包含身份验证、个人、位置、健康、财务、通信等敏感数据。</p>
+  <p>插件不会向开发者、分析工具或第三方发送这些数据。复制或导出 HAR 仅在你操作时写入本地剪贴板或文件；分享前请自行检查和脱敏。你可随时暂停录制、清空记录或关闭面板。</p>
+  <a href="https://biubiuhu.github.io/network-copy/PRIVACY.html" target="_blank" rel="noopener noreferrer">查看隐私政策</a>
+  <div class="privacy-actions">
+    <button id="privacyLater" class="tool-btn">稍后</button>
+    <button id="privacyAccept" class="tool-btn">同意并开始录制</button>
+  </div>
+</dialog>
 <div id="toast" hidden></div>
 <script src="panel.js"></script>
 </body>
