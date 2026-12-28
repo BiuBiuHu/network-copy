@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Network Copy - 一键复制网络信息",
+  "version": "1.0.0",
+  "description": "DevTools 网络抓包面板：一键复制 cURL / Fetch / 完整请求响应信息，支持过滤、保留日志与 HAR 导出。",
+  "devtools_page": "devtools.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
