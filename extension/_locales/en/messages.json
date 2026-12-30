@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Network Copy - DevTools Network Inspector"
+  },
+  "extDescription": {
+    "message": "Inspect HTTP requests and responses, copy selected fields as JSON, cURL or Markdown, and export HAR from Chrome DevTools."
+  }
+}

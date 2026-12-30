@@ -1,12 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "Network Copy - 一键复制网络信息",
-  "version": "1.0.1",
-  "description": "DevTools 网络抓包面板：一键复制 cURL、JSON 和请求响应信息，支持过滤、保留日志与 HAR 导出。",
+  "name": "__MSG_extName__",
+  "version": "1.0.2",
+  "description": "__MSG_extDescription__",
   "devtools_page": "devtools.html",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
-  }
+  },
+  "default_locale": "en",
+  "homepage_url": "https://biubiuhu.github.io/network-copy/"
 }
