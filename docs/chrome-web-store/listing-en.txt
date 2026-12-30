@@ -1,0 +1,23 @@
+Network Copy is a free, open-source Chrome DevTools network inspector for developers and QA engineers. Quickly find the right HTTP request, inspect headers, payload and response, then copy exactly the debugging context you need.
+
+KEY FEATURES
+• Inspect HTTP requests and responses in a sortable list, timeline and waterfall.
+• Filter by URL, method, HTTP status or resource type.
+• Copy selected request and response fields as structured JSON, including URL, trace ID, query parameters, POST payload and response body. Missing fields are skipped.
+• Copy a cURL command, individual fields or a readable Markdown report for an issue or pull request.
+• Export the current filtered network log as a HAR file.
+• Pause recording, preserve logs across navigation, clear the list and resize the detail pane.
+
+HOW TO USE
+1. Install Network Copy and open a page in Chrome.
+2. Open Developer Tools (F12 or Command + Option + I on Mac) and select the Network Copy panel.
+3. Agree to start recording, reload the page or trigger a request. Select the request and open the Copy (复制) tab to choose fields or export formats.
+
+The current DevTools panel interface is in Simplified Chinese. The English quick-start guide and interactive demo explain the controls.
+
+PRIVACY
+Network data is processed locally in the DevTools panel after you agree to record. No developer backend, analytics, additional host permissions or separate telemetry. Copies and HAR exports may contain credentials or personal data; review and redact sensitive values before sharing or replaying.
+
+Free and open source under the MIT license.
+Website and live demo: https://biubiuhu.github.io/network-copy/
+Source and support: https://github.com/BiuBiuHu/network-copy

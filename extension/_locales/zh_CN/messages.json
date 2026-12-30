@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Network Copy - 一键复制网络信息"
+  },
+  "extDescription": {
+    "message": "Chrome DevTools 网络抓包面板：筛选和查看请求响应，一键复制 JSON、cURL、Markdown，导出 HAR。"
+  }
+}
